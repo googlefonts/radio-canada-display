@@ -186059,7 +186059,7 @@ unicode = 32;
 {
 color = 6;
 glyphname = nbspace;
-lastChange = "2026-12-02 15:04:59 +0000";
+lastChange = "2026-12-02 16:47:37 +0000";
 layers = (
 {
 layerId = m001;
@@ -186071,11 +186071,11 @@ width = 180;
 },
 {
 layerId = "0FBEF888-22EE-4252-B2E1-876C7C46D36F";
-width = 236;
+width = 242;
 },
 {
 layerId = "21CCD85F-956B-4687-853C-4FC448783FA1";
-width = 205;
+width = 223;
 },
 {
 associatedMasterId = m001;
@@ -186103,7 +186103,7 @@ width = 205;
 },
 {
 layerId = "72729508-ADF7-44E0-8B98-460A91F8AFC1";
-width = 205;
+width = 131;
 },
 {
 associatedMasterId = "72729508-ADF7-44E0-8B98-460A91F8AFC1";
@@ -186113,7 +186113,7 @@ width = 205;
 },
 {
 layerId = "28FE646F-1A6B-4FDC-A8DF-D600F4D3B866";
-width = 185;
+width = 122;
 },
 {
 associatedMasterId = "28FE646F-1A6B-4FDC-A8DF-D600F4D3B866";
@@ -186123,7 +186123,7 @@ width = 185;
 },
 {
 layerId = "8A369B62-B10E-460B-89E6-B13519BF8726";
-width = 245;
+width = 148;
 },
 {
 associatedMasterId = "8A369B62-B10E-460B-89E6-B13519BF8726";
@@ -186133,7 +186133,7 @@ width = 245;
 },
 {
 layerId = "10FCB3D0-5026-4E7E-ADB4-4EC4F05156B5";
-width = 229;
+width = 141;
 },
 {
 associatedMasterId = "10FCB3D0-5026-4E7E-ADB4-4EC4F05156B5";
@@ -186142,6 +186142,7 @@ name = backup;
 width = 229;
 }
 );
+metricWidth = space;
 unicode = 160;
 },
 {

@@ -1,6 +1,9 @@
 {
 .appVersion = "3532";
 .formatVersion = 3;
+DisplayStrings = (
+"/nbspace"
+);
 axes = (
 {
 name = Weight;
@@ -163011,7 +163014,7 @@ unicode = 32;
 {
 color = 6;
 glyphname = nbspace;
-lastChange = "2026-12-02 16:15:37 +0000";
+lastChange = "2026-12-02 16:47:21 +0000";
 layers = (
 {
 layerId = "F2AC5CF9-ED30-4E46-9FE7-F9F0E638B000";
@@ -163023,11 +163026,11 @@ width = 180;
 },
 {
 layerId = "97387E0C-6FC1-4791-86B4-C05126CC0D93";
-width = 205;
+width = 223;
 },
 {
 layerId = "6D4D021C-9599-486F-97F1-28957702F292";
-width = 236;
+width = 242;
 },
 {
 associatedMasterId = "F2AC5CF9-ED30-4E46-9FE7-F9F0E638B000";
@@ -163094,6 +163097,7 @@ name = backup;
 width = 122;
 }
 );
+metricWidth = space;
 unicode = 160;
 },
 {
