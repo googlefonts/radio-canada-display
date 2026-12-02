@@ -14,11 +14,11 @@ stat:
     values:
     - name: Condensed
       value: 75
+    - name: SemiCondensed
+      value: 87.5
     - name: Normal
       value: 100
       flags: 2
-    - name: SemiExpanded
-      value: 112.5
   - name: Weight
     tag: wght
     values:
@@ -49,6 +49,8 @@ stat:
     values:
     - name: Condensed
       value: 75
+    - name: SemiCondensed
+      value: 87.5
     - name: Normal
       value: 100
       flags: 2
