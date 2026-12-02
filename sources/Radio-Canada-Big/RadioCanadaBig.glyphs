@@ -275,7 +275,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Light;
@@ -352,7 +352,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 id = "21CCD85F-956B-4687-853C-4FC448783FA1";
@@ -428,7 +428,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = SemiBold;
@@ -505,7 +505,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Bold;
@@ -582,7 +582,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Light_Condensed;
@@ -659,7 +659,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Condensed;
@@ -736,7 +736,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = SemiBold_Condensed;
@@ -813,7 +813,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Bold_Condensed;

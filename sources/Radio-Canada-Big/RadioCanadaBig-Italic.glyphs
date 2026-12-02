@@ -257,7 +257,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Light;
@@ -335,7 +335,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 id = "97387E0C-6FC1-4791-86B4-C05126CC0D93";
@@ -412,7 +412,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Bold;
@@ -490,7 +490,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 id = "7AB14207-A9BB-4A25-8219-EE1587C0BF30";
@@ -567,7 +567,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Light;
@@ -645,7 +645,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Condensed;
@@ -723,7 +723,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 iconName = Bold;
@@ -801,7 +801,7 @@ value = 1063;
 },
 {
 name = winDescent;
-value = 275;
+value = 283;
 }
 );
 id = "2C2135BC-41A2-4978-818F-5A7A44BC3018";
