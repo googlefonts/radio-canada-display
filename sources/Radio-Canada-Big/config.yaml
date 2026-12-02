@@ -1,48 +1,76 @@
-    sources:
-      - RadioCanadaBig.glyphs
-      - RadioCanadaBig-Italic.glyphs
-    axisOrder:
-      - wght
-    familyName: "Radio Canada Big"
-    buildStatic: true
-    stat:
-      RadioCanadaBig[wght].ttf:
-      - name: Weight
-        tag: wght
-        values:
-        - name: Regular
-          value: 400
-          linkedValue: 700
-          flags: 2
-        - name: Medium
-          value: 500
-        - name: SemiBold
-          value: 600
-        - name: Bold
-          value: 700
-      - name: Italic
-        tag: ital
-        values:
-        - name: Roman
-          value: 0
-          linkedValue: 1
-          flags: 2
-      RadioCanadaBig-Italic[wght].ttf:
-      - name: Weight
-        tag: wght
-        values:
-        - name: Regular
-          value: 400
-          linkedValue: 700
-          flags: 2
-        - name: Medium
-          value: 500
-        - name: SemiBold
-          value: 600
-        - name: Bold
-          value: 700
-      - name: Italic
-        tag: ital
-        values:
-        - name: Italic
-          value: 1
+sources:
+  - RadioCanadaBig.glyphs
+  - RadioCanadaBig-Italic.glyphs
+axisOrder:
+  - wdth
+  - wght
+  - ital
+familyName: Radio Canada Big
+cleanUp: true
+stat:
+  RadioCanadaBig[wdth,wght].ttf:
+  - name: Width
+    tag: wdth
+    values:
+    - name: Condensed
+      value: 75
+    - name: Normal
+      value: 100
+      flags: 2
+    - name: SemiExpanded
+      value: 112.5
+  - name: Weight
+    tag: wght
+    values:
+    - name: Light
+      value: 300
+    - name: Regular
+      value: 400
+      linkedValue: 700
+      flags: 2
+    - name: Medium
+      value: 500
+    - name: SemiBold
+      value: 600
+    - name: Bold
+      value: 700
+    - name: ExtraBold
+      value: 800
+  - name: Italic
+    tag: ital
+    values:
+    - name: Roman
+      value: 0
+      linkedValue: 1
+      flags: 2
+  RadioCanadaBig-Italic[wdth,wght].ttf:
+  - name: Width
+    tag: wdth
+    values:
+    - name: Condensed
+      value: 75
+    - name: Normal
+      value: 100
+      flags: 2
+  - name: Weight
+    tag: wght
+    values:
+    - name: Light
+      value: 300
+    - name: Regular
+      value: 400
+      linkedValue: 700
+      flags: 2
+    - name: Medium
+      value: 500
+    - name: SemiBold
+      value: 600
+    - name: Bold
+      value: 700
+    - name: ExtraBold
+      value: 800
+  - name: Italic
+    tag: ital
+    values:
+    - name: Italic
+      value: 1
