@@ -280190,7 +280190,7 @@ value = "Étienne Aubert Bonn";
 },
 {
 key = designerURL;
-value = "http://www.coppersandbrasses.com";
+value = "https://www.coppersandbrasses.com";
 },
 {
 key = licenses;
@@ -280216,7 +280216,7 @@ value = "Coppers and Brasses";
 },
 {
 key = manufacturerURL;
-value = "http://www.coppersandbrasses.com";
+value = "https://www.coppersandbrasses.com";
 },
 {
 key = vendorID;
